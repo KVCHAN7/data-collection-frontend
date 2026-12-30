@@ -1,0 +1,64 @@
+:root {
+  --dcs-primary: #4a5cf0;
+  --dcs-accent: #13c2c2;
+  --dcs-bg: #f5f7fa;
+}
+
+html, body, #app {
+  margin: 0; padding: 0; height: 100%;
+  font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--dcs-bg);
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #5b6ff5 0%, #13c2c2 100%);
+}
+
+.auth-card {
+  width: 420px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px 36px 30px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+.auth-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.auth-sub {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 28px;
+}
+
+.plan-card {
+  border: 2px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 28px 24px;
+  background: #fff;
+  transition: all .2s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.plan-card.featured {
+  border-color: var(--dcs-primary);
+  box-shadow: 0 10px 30px rgba(74,92,240,0.2);
+  transform: translateY(-8px);
+}
+.plan-card .plan-name { font-size: 20px; font-weight: 600; }
+.plan-card .plan-price { font-size: 36px; font-weight: 700; color: var(--dcs-primary); margin: 14px 0; }
+.plan-card .plan-price .unit { font-size: 14px; color: #999; font-weight: 400; }
+.plan-card .plan-features { list-style: none; padding: 0; margin: 18px 0 24px; font-size: 14px; color: #555; }
+.plan-card .plan-features li { padding: 6px 0; border-bottom: 1px dashed #eee; }
+
+.dim { color: #888; font-size: 13px; }
+.tag-status { margin-left: 6px; }
